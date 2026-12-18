@@ -1,0 +1,20 @@
+@layer base {
+  *, ::before, ::after, ::backdrop, ::file-selector-button {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: light;
+    scrollbar-color: hsl(var(--muted-foreground)) hsl(var(--background));
+  }
+
+  html[data-theme="dark"],
+  html[data-theme="midnight"],
+  html[data-theme="oled"] {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
